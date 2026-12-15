@@ -1,0 +1,15 @@
+{
+ "mnist_test": 0.9802,
+ "usps_source_only": 0.1699053313403089,
+ "wall_seconds_train": 72.8,
+ "usps_standardised": 0.5530642750373692,
+ "wall_seconds_prep": 1.8,
+ "usps_aligned": 0.8495266567015446,
+ "wall_seconds_align": 1.9,
+ "usps_aligned_stretched": 0.8545092177379173,
+ "wall_seconds_align2": 2.0,
+ "usps_pseudo_labelled": 0.9197807673143996,
+ "wall_seconds_pseudo": 62.1,
+ "usps_supervised": 0.9591429995017439,
+ "wall_seconds_upper": 25.6
+}
